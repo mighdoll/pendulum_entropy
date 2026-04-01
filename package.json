@@ -1,0 +1,23 @@
+{
+  "name": "pendulum-entropy",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "check": "biome check --write .",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "wesl": "^0.7.26",
+    "wgsl-edit": "^0.0.25",
+    "wgsl-play": "^0.0.39"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.4.10",
+    "@webgpu/types": "^0.1.61",
+    "typescript": "^5.9.3",
+    "vite": "^8.0.3",
+    "wesl-plugin": "^0.6.74"
+  }
+}
